@@ -1,18 +1,19 @@
 
-## Relevant documentation
-N/A
 
 ## Design
 
-Vibe
 
-Colors
+### Vibe
+* Minimalist
+* Calm
+* Very modern. Don't shy away from design elements that have become popular in the AI era of 2026
 
+### Colors
+Color options are in /ESCAPE-v2-design_references. There are 4 design options (Design1 - Design4). Design 1 is the only one that uses multiple palettes. Use "magnolia-petal" and "jazz-blue" as the main colors and use "night-fog" sparingly as accents.
 
+### Frameworks to use
 
-Frameworks to use
-
-Apple Glass
+Use Apple Liquid Glass elements to make the design feel less aggressive or stark. 
 
 
 
