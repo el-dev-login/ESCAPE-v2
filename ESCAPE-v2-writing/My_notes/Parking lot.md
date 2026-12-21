@@ -10,3 +10,6 @@ If you're designing a privacy-first architecture, I can help map out the cleanes
 SnapTrade
 Quiltt
 Teller
+
+
+Decisions inbox as a concept
