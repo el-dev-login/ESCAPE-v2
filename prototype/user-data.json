@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "uuid": "demo-0001",
+    "email": "crystal@ESCAPE.com",
+    "homeAirport": "All NYC airports"
+  },
+
+  "creditCards": [
+    { "id": "csp", "name": "Chase Sapphire Preferred", "short": "CSP", "issuer": "Chase" },
+    { "id": "c1v", "name": "Capital One Venture Rewards", "short": "C1 Venture", "issuer": "Capital One" },
+    { "id": "united", "name": "United Explorer", "short": "United Explorer", "issuer": "Chase" },
+    { "id": "aeroplan", "name": "Chase Air Canada Aeroplan", "short": "Aeroplan", "issuer": "Chase" },
+    { "id": "bcp", "name": "American Express Blue Cash Preferred", "short": "AmEx BCP", "issuer": "American Express" }
+  ],
+
+  "cardGuide": [
+    { "category": "General spend", "card": "c1v" },
+    { "category": "Grocery", "card": "bcp" },
+    { "category": "Restaurants", "card": "csp" },
+    { "category": "Gas", "card": "csp" },
+    { "category": "Travel", "card": "csp" },
+    { "category": "Flights", "card": "csp" },
+    { "category": "United flights", "card": "united" },
+    { "category": "Vacation homes", "card": "csp" },
+    { "category": "Streaming", "card": "bcp" }
+  ],
+
+  "strategy": [
+    {
+      "id": "spend",
+      "name": "Spend",
+      "rating": 3,
+      "headline": "Airline not chosen yet",
+      "detail": "5 cards cover every category; no card earns more than 2x on general travel"
+    },
+    {
+      "id": "save",
+      "name": "Save & invest",
+      "rating": 4,
+      "headline": "Almost fully invested",
+      "detail": "$8,000 sitting uninvested at Fidelity; $40K cash earning 4.05%"
+    },
+    {
+      "id": "borrow",
+      "name": "Borrow",
+      "rating": 3,
+      "headline": "Car loan autopay is off",
+      "detail": "Student loan on autopay; both loans are below the 4.0% HYSA rate"
+    },
+    {
+      "id": "tax",
+      "name": "Taxes",
+      "rating": 2,
+      "headline": "1 of 3 tax breaks on track",
+      "detail": "401k maxed automatically; HSA and IRA contributions not set up"
+    },
+    {
+      "id": "security",
+      "name": "Accounts & security",
+      "rating": 3,
+      "headline": "One account over its insurance limit",
+      "detail": "Empower 401k ($700K) is above the $500K SIPC limit"
+    }
+  ],
+
+  "reminders": [
+    { "text": "Car loan payment is manual this month", "sub": "$1,100 · autopay is off" }
+  ],
+
+  "decisions": [
+    {
+      "id": "d1",
+      "category": "spend",
+      "title": "Which airline do you want to prioritize?",
+      "priority": "High",
+      "due": "2027-01-15",
+      "roi": "Decides which travel card to add next",
+      "options": []
+    },
+    {
+      "id": "d2",
+      "category": "borrow",
+      "title": "Should you make extra loan payments, and to which loans?",
+      "priority": "Medium",
+      "due": "2027-01-31",
+      "roi": "Both loans (2.60%, 2.25%) are below the 4.0% HYSA rate",
+      "options": [
+        "Pay extra when a loan's rate beats the 4.0% national HYSA rate",
+        "Pay extra when a loan's rate beats my own HYSA rate",
+        "Pay extra only on loans above 10%",
+        "Pay off anyway"
+      ]
+    }
+  ],
+
+  "tasks": [
+    {
+      "id": "t1",
+      "category": "borrow",
+      "title": "Turn on autopay or set an alert for the car loan",
+      "priority": "High",
+      "due": "2026-12-31",
+      "roi": "Avoids a missed $1,100 payment"
+    },
+    {
+      "id": "t2",
+      "category": "tax",
+      "title": "Set up HSA contributions",
+      "priority": "High",
+      "due": "2027-01-15",
+      "roi": "Plan: max HSA"
+    },
+    {
+      "id": "t3",
+      "category": "tax",
+      "title": "Set up IRA contributions",
+      "priority": "Medium",
+      "due": "2027-01-31",
+      "roi": "Plan: max IRA"
+    },
+    {
+      "id": "t4",
+      "category": "spend",
+      "title": "Add a card with more than 2x points on general travel and flights",
+      "priority": "Low",
+      "due": "2027-02-28",
+      "roi": "More points on CSP's travel and flight spend"
+    }
+  ],
+
+  "saveInvest": {
+    "fidelity": {
+      "total": 880000,
+      "availableToTrade": 8000,
+      "accounts": [
+        { "name": "Taxable brokerage", "balance": 250000, "holdings": [["IVV", 72], ["IYW", 28]] },
+        { "name": "IRA", "balance": 384000, "holdings": [["IYW", 2], ["PBW", 5], ["SPY", 55], ["VGT", 36]] },
+        { "name": "Roth IRA", "balance": 207000, "holdings": [["SPY", 32], ["VGT", 67]] },
+        { "name": "529", "balance": 2400, "holdings": [["NH Fidelity 500 index", 100]] },
+        { "name": "HSA", "balance": 11500, "holdings": [["IGV", 100]] }
+      ]
+    },
+    "wealthfront": {
+      "cash": { "balance": 40000, "apy": 4.05 },
+      "brokerage": {
+        "balance": 27000,
+        "holdings": [["Muni bonds", 27], ["US stocks", 32], ["Foreign developed stocks", 16], ["Emerging market stocks", 14], ["Dividend growth stocks", 10]]
+      },
+      "lineOfCredit": { "available": 7900, "rate": 5.22, "activated": false }
+    }
+  },
+
+  "loans": [
+    { "name": "Student loan", "monthly": 1437, "monthsLeft": 10, "autopay": true, "rate": 2.60 },
+    { "name": "Car loan", "monthly": 1100, "monthsLeft": 14, "autopay": false, "rate": 2.25 }
+  ],
+
+  "taxPlan": [
+    { "name": "Max 401k", "status": "Automated max" },
+    { "name": "Max HSA", "status": "Account and contributions not set up" },
+    { "name": "Max IRA", "status": "Contributions not set up" }
+  ],
+
+  "institutions": [
+    { "name": "Wealthfront", "accounts": [["HYSA", 100000], ["Brokerage", 100000], ["Debit card", null]] },
+    { "name": "Charles Schwab", "accounts": [["Checking", 50000]] },
+    { "name": "Fidelity", "accounts": [["IRA", 300000], ["HSA", 20000], ["Brokerage", 400000]] },
+    { "name": "Wells Fargo", "accounts": [["Checking", null], ["Credit card limit", 10000]] },
+    { "name": "Chase", "accounts": [["Credit card limit", 100000]] },
+    { "name": "American Express", "accounts": [["Credit card limit", 80000]] },
+    { "name": "Capital One", "accounts": [["Credit card limit", 10000]] },
+    { "name": "Empower", "accounts": [["401k", 700000]] }
+  ]
+}
