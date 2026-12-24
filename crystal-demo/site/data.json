@@ -1,0 +1,227 @@
+{
+  "person": {
+    "firstName": "Crystal",
+    "initials": "CR"
+  },
+
+  "strategy": "Grow what you earn, spend it where it earns you travel, and protect it so nothing slips.",
+  "reminder": "Your car payment autopay doesn't work.",
+
+  "statusLabels": {
+    "onTrack": "On track",
+    "partly": "Partly set up",
+    "needsWork": "Needs work"
+  },
+
+  "categories": {
+    "spend": { "name": "Spend", "icon": "card", "status": "onTrack" },
+    "saveInvest": { "name": "Save & Invest", "icon": "piggy", "status": "partly" },
+    "borrow": { "name": "Borrow", "icon": "bank", "status": "onTrack" },
+    "taxes": { "name": "Taxes", "icon": "receipt", "status": "needsWork" },
+    "accounts": { "name": "Accounts & Security", "icon": "lock", "status": "partly" }
+  },
+  "categoryOrder": ["spend", "saveInvest", "borrow", "taxes", "accounts"],
+
+  "option1": {
+    "readyTitle": "When you're ready, Crystal",
+    "decisions": [
+      {
+        "title": "What airline do you want to prioritize?",
+        "reason": "It would help narrow down which travel card and points to focus on."
+      },
+      {
+        "title": "Do you want to pay extra on your loans?",
+        "reason": "Both loan rates are lower than what your savings earn, so there's no rush."
+      }
+    ],
+    "strategyTitle": "Your strategy",
+    "strategyLabels": [
+      { "label": "Make", "icon": "trend" },
+      { "label": "Spend", "icon": "wallet" },
+      { "label": "Protect", "icon": "shield" }
+    ],
+    "jobsTitle": "Your money, in three jobs",
+    "jobs": [
+      {
+        "id": "make",
+        "title": "Make Money",
+        "icon": "trend",
+        "sentence": "Keep a 6-month cushion, fill 401k, HSA and IRA first, then auto-invest the rest.",
+        "categories": ["saveInvest", "taxes"],
+        "working": ["Saving is automatic", "401k is on track to max"],
+        "notYet": ["More in tech than planned", "HSA and IRA contributions aren't set up"],
+        "nextStep": "Set up HSA contributions",
+        "reason": "It lowers your taxes.",
+        "button": "Open Make Money"
+      },
+      {
+        "id": "spend",
+        "title": "Spend Money",
+        "icon": "wallet",
+        "sentence": "Put every purchase on the card that earns most, and pay loans on time.",
+        "categories": ["spend", "borrow"],
+        "working": ["Best card picked for each kind of purchase", "Student loan is on autopay"],
+        "notYet": ["No card earns more than 2x on general travel"],
+        "nextStep": "Add a card that earns more than 2x on general travel",
+        "reason": "You'd earn more on trips you already take.",
+        "button": "Open Spend Money"
+      },
+      {
+        "id": "protect",
+        "title": "Protect Money",
+        "icon": "shield",
+        "sentence": "Lock down logins, freeze credit, and keep the right coverage in place.",
+        "categories": ["accounts"],
+        "working": ["Password manager and credit freeze are in place"],
+        "notYet": ["2FA is missing on some accounts", "Insurance hasn't been reviewed"],
+        "nextStep": "Turn on 2FA for every financial account",
+        "reason": "It makes your accounts harder to break into.",
+        "button": "Open Protect Money"
+      }
+    ]
+  },
+
+  "option2": {
+    "nextTitle": "Here's what's next, Crystal",
+    "items": [
+      {
+        "type": "task",
+        "title": "Add a card that earns more than 2x on general travel.",
+        "reason": "You'd earn more on trips you already take."
+      },
+      {
+        "type": "task",
+        "title": "Set up HSA contributions.",
+        "reason": "It lowers your taxes."
+      },
+      {
+        "type": "decision",
+        "title": "What airline do you want to prioritize?",
+        "reason": "It would help narrow down which travel card and points to focus on."
+      }
+    ],
+    "planTitle": "My 2027 financial plan",
+    "opportunityLabel": "Biggest opportunity",
+    "opportunity": "taxes",
+    "strategyLabel": "Your strategy",
+    "startCategory": "taxes",
+    "details": {
+      "spend": {
+        "strategy": "Put every purchase on the card that earns most, and turn points into travel.",
+        "plan": [
+          { "text": "Use the best card for each kind of purchase", "state": "done", "stateLabel": "In place" },
+          { "text": "Add a card that earns more than 2x on general travel", "state": "notStarted", "stateLabel": "Not started" }
+        ]
+      },
+      "saveInvest": {
+        "strategy": "Keep a cushion, and invest the rest mostly in broad US funds.",
+        "plan": [
+          { "text": "Save $3,200 a month automatically", "state": "done", "stateLabel": "In place" },
+          { "text": "Keep 95% of my money working", "state": "partial", "stateLabel": "85% today" },
+          { "text": "Hold 30% in sector funds", "state": "partial", "stateLabel": "70% today" }
+        ]
+      },
+      "borrow": {
+        "strategy": "Pay every loan on time.",
+        "plan": [
+          { "text": "Student loan on autopay", "state": "done", "stateLabel": "In place" },
+          { "text": "Car loan paid by hand each month", "state": "done", "stateLabel": "In place" }
+        ]
+      },
+      "taxes": {
+        "strategy": "Use every tax-advantaged account before investing in taxable ones.",
+        "plan": [
+          { "text": "Max my 401k", "state": "done", "stateLabel": "On track" },
+          { "text": "Max my HSA", "state": "notStarted", "stateLabel": "Not started" },
+          { "text": "Max my IRA", "state": "notStarted", "stateLabel": "Not started" }
+        ]
+      },
+      "accounts": {
+        "strategy": "Make accounts hard to break into, and keep money insured.",
+        "plan": [
+          { "text": "Password manager and credit freeze", "state": "done", "stateLabel": "In place" },
+          { "text": "2FA on every account", "state": "partial", "stateLabel": "Partly done" },
+          { "text": "Insurance review", "state": "notStarted", "stateLabel": "Not started" }
+        ]
+      }
+    }
+  },
+
+  "cardGuide": [
+    { "category": "General spend", "card": "Capital One Venture Rewards", "earn": "2x miles" },
+    { "category": "Groceries", "card": "Amex Blue Cash Preferred", "earn": "6% cash back" },
+    { "category": "Restaurants", "card": "Chase Sapphire Preferred", "earn": "3x points" },
+    { "category": "Gas", "card": "Chase Sapphire Preferred", "earn": "3x points" },
+    { "category": "Travel", "card": "Chase Sapphire Preferred", "earn": "2x points" },
+    { "category": "Flights", "card": "Chase Sapphire Preferred", "earn": "2x points" },
+    { "category": "United flights", "card": "United Explorer", "earn": "3x miles" },
+    { "category": "Vacation homes", "card": "Chase Sapphire Preferred", "earn": "3x points" },
+    { "category": "Streaming", "card": "Amex Blue Cash Preferred", "earn": "6% cash back" }
+  ],
+
+  "gapLabels": {
+    "onPlan": "On plan",
+    "bitOff": "A bit off",
+    "farOff": "Far off"
+  },
+
+  "saveInvest": {
+    "title": "Save & Invest",
+    "category": "saveInvest",
+    "planLabel": "My 2027 plan",
+    "planSentence": "Save $3,200 a month automatically, keep 95% of my money working, and use US broad-market funds as the base.",
+    "boxes": [
+      { "label": "Saved each month", "today": "$3,200", "plan": "$3,200", "gap": "onPlan" },
+      { "label": "Money working", "today": "85%", "plan": "95%", "gap": "bitOff" },
+      { "label": "Sector funds, mostly tech", "today": "70%", "plan": "30%", "gap": "farOff" }
+    ],
+    "mixTitle": "My investment mix",
+    "mixTodayLabel": "Today",
+    "mixPlanLabel": "My plan",
+    "mix": [
+      { "name": "Cash", "today": 15, "plan": 5, "color": "#B9AEA2" },
+      { "name": "High-yield savings", "today": 5, "plan": 10, "color": "#93CDEB" },
+      { "name": "Bonds", "today": 2, "plan": 10, "color": "#A79DD8" },
+      { "name": "US broad-market funds", "today": 6, "plan": 35, "color": "#1A6A9F" },
+      { "name": "Sector funds", "today": 70, "plan": 30, "color": "#002252" },
+      { "name": "International funds", "today": 2, "plan": 10, "color": "#5B4E9B" }
+    ],
+    "nextStep": {
+      "title": "Move about $70,000 from tech funds into US broad-market funds.",
+      "detail": "Start in your IRA, where selling isn't taxed."
+    },
+    "partsTitle": "See all 7 parts of my plan",
+    "partsColumns": ["Part of my plan", "Today", "Plan", ""],
+    "parts": [
+      { "name": "Saved each month", "today": "$3,200", "plan": "$3,200", "gap": "onPlan" },
+      { "name": "Money working", "today": "85%", "plan": "95%", "gap": "bitOff" },
+      { "name": "Sector funds, mostly tech", "today": "70%", "plan": "30%", "gap": "farOff" },
+      { "name": "US broad-market funds", "today": "6%", "plan": "35%", "gap": "farOff" },
+      { "name": "Bonds", "today": "2%", "plan": "10%", "gap": "bitOff" },
+      { "name": "International funds", "today": "2%", "plan": "10%", "gap": "bitOff" },
+      { "name": "High-yield savings", "today": "5%", "plan": "10%", "gap": "onPlan" }
+    ]
+  },
+
+  "makeMoney": {
+    "title": "Make Money",
+    "sentence": "Keep a 6-month cushion, fill 401k, HSA and IRA first, then auto-invest the rest.",
+    "flowTitle": "Where my $3,200 goes each month",
+    "keyThick": "Thicker line = more money",
+    "keyDotted": "No deposits yet",
+    "sourceAmount": "$3,200",
+    "sourceLabel": "a month, automatically",
+    "sourceMonthly": 3200,
+    "accounts": [
+      { "name": "401k", "monthly": 2000, "today": "$2,000", "plan": "$2,000", "inside": "Mostly tech funds", "label": "Fits this account", "labelType": "good" },
+      { "name": "HSA", "monthly": 0, "today": "$0", "plan": "$350", "inside": "", "label": "Not set up yet", "labelType": "empty" },
+      { "name": "IRA", "monthly": 0, "today": "$0", "plan": "$600", "inside": "Mostly tech funds", "label": "No monthly deposits yet", "labelType": "empty" },
+      { "name": "Brokerage", "monthly": 1200, "today": "$1,200", "plan": "$250", "inside": "Tech funds, cash, some bonds", "label": "Bonds may fit better in your 401k", "labelType": "idea" }
+    ],
+    "nextStep": {
+      "title": "Set up your HSA and send it $350 a month from what now goes to brokerage.",
+      "detail": "It lowers your taxes."
+    },
+    "links": ["saveInvest", "taxes"]
+  }
+}

@@ -1,38 +1,52 @@
+# Visual Design
 
+## Reference documentation
 
-## Design
-
+/ESCAPE-v2-design_reference/UXDesign.pdf
 
 ### Vibe
-* Minimalist
-* Calm
-* Very modern. Don't shy away from design elements that have become popular in the AI era of 2026
+
+- Minimalist
+- Calm
+- Very modern. Don't shy away from design elements that have become popular in the AI era of 2026
 
 ### Colors
-Color options are in /ESCAPE-v2-design_references. There are 4 design options (Design1 - Design4). Design 1 is the only one that uses multiple palettes. Use "magnolia-petal" and "jazz-blue" as the main colors and use "night-fog" sparingly as accents.
+
+For now, the design is grayscale only (white, black and grays) so the focus stays on information, not visual style. Color will be revisited later.
+
+| Token | Light | Dark | Used for |
+| --- | --- | --- | --- |
+| bg | #FFFFFF | #111111 | Page background |
+| panel | #FFFFFF | #181818 | Cards, inboxes, menu, pop-ups |
+| soft | #F2F2F2 | #232323 | Light fills: count tags, "Needs work" tag, expanded to-do |
+| ink | #111111 | #F2F2F2 | Main text, icons, filled buttons, rating bars |
+| mute | #5E5E5E | #A8A8A8 | Secondary text |
+| line | #DDDDDD | #333333 | Dividers, empty rating bars |
+| edge | #CFCFCF | #3A3A3A | Card and panel borders |
+
+- Shapes: square corners on all cards, buttons and tags. Only checkboxes, radio buttons and the round menu and close buttons are circles.
+- No shadows, gradients or blur.
+- Status is shown by fill, not color, with the strongest fill for the best status:
+	- On track (4-5): solid black tag
+	- Needs work (2-3): light gray tag
+	- Behind (1): outlined tag
+	- Not started (0): dashed outline tag
+- Dark mode follows the device setting, using the dark values above.
 
 ### Frameworks to use
 
-Use Apple Liquid Glass elements to make the design feel less aggressive or stark. 
+Use Apple Liquid Glass elements to make the design feel less aggressive or stark.
 
-
-
-
-
-## Components
-
-Category strategy card
-* Each category has a summary version and a detailed version. The summary version is a "module" that lives on the home page within the "strategy  & status dashboard."
-* When you click the "module" you go to the full page, which has the detailed version.
-
+# UX & Interaction Specs
 
 ## Title component
-Logo at the top
 
+Left to right: logo, quick links, menu
 
 ## Menu
 
 #### Linked items
+
 1. Home
 2. My info
 3. To-dos
@@ -41,31 +55,28 @@ Logo at the top
 
 #### Functionality
 
-* Hamburger menu button on bottom right and left
-* Click hamburger menu and the menu expands. Strip of icons across the bottom of the screen, arranged horizontally.
-* Menu can scroll side to side if icons surpass width of screen.
+- Hamburger menu button
+- Click hamburger menu and the menu expands. Strip of icons across the top of the screen, arranged horizontally.
+- Menu can scroll side to side if icons surpass available width of screen.
 
+## Home page content
 
+- "Make money" module
+- "Spend money" module
+- "Protect money" module
+- "To-do's" module
 
+## Make money, Spend money, and Protect money modules
 
-## Navigation map
+- Each module contains 3 statements that explain how the user's finances are doing with status icons.
+- Each statement can be expanded to show more detail.
 
+<!-- Save for later -->
 
-
-## Page details
-
-### Home page
-* Quick access info module
-	* Button for credit card note pop-up
-	* Reminders
-* Strategy & status dashboard module
-	* Takes just the important items from strategy and shows status
-* To-do's module
-
-
+```
 ### My info
 
-Global actions / settings and modules of specific data. 
+Global actions / settings and modules of specific data.
 
 Modules local actions
 * Delete individual data point
@@ -76,25 +87,4 @@ Global Actions
 * change e-mail
 * Delete my account
 
-
-## Full page category strategy
-
-What's it look like?
-* A flow diagram could be nice tbh
-
-Save & invest
-* The plan is a flow diagram
-* New money comes in, then it gets sorted. Then you see the snapshot of funds. Shown based on the defined balance. 
-* Then maybe just some bullet points
-
-## Establishing the user's strategy
-
-1. Ask the user if they want to start from a blank strategy or start from a baseline
-2. Rank each decision they need to make Put it in the different categories. These decisions are added to the Financial Strategy.
-3. Then the gap between reality and the Financial Strategy drives the R/Y/G designations
-
-Example: 
-The Borrow category has the question "Should I make extra payments to any of my loans?" The user has to make this decision. We suggest options. They pick one. It's committed to the Financial Strategy.
-
-Example:
-The Save & Invest category has the question "Should I find a new HYSA?" The user has to make this decision. We suggest options. They pick on. It's committed to the Financial Strategy.
+```
